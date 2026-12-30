@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+.daedala/
+.assets/
+*.log
+.DS_Store
+shots/
+local/
+out/

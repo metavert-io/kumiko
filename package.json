@@ -1,0 +1,25 @@
+{
+  "name": "kumiko",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lanterns and a screen of Japanese wooden lattice, and the light they throw round a room: traced live in the browser. Made with Daedala.",
+  "license": "MIT",
+  "homepage": "https://metavert.io/3dweb/kumiko",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite web",
+    "build": "vite build web",
+    "test": "node --test test/",
+    "still": "node scripts/still.mjs"
+  },
+  "dependencies": {
+    "daedala": "github:metavert-io/daedala#87fc089fc09c9db5cec621381a6a185c832101dd"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "vite": "7.3.8"
+  }
+}

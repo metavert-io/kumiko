@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Kumiko</title>
+<meta name="description" content="Lanterns and a screen of Japanese wooden lattice in a tea room at dusk, and the patterns their light throws round it. Walk round them, turn them, and see how one is made.">
+<meta name="theme-color" content="#0b0705">
+<style>html, body { margin: 0; height: 100%; background: #0b0705; color: #eadfcd; font: 15px/1.4 "Hiragino Mincho ProN", "Iowan Old Style", Georgia, serif; overflow: hidden }
+canvas { position: fixed; inset: 0; width: 100vw; height: 100vh; object-fit: cover; cursor: grab; touch-action: none } canvas:active { cursor: grabbing }
+#words { position: fixed; left: 32px; bottom: 112px; font-size: 19px; text-shadow: 0 1px 10px #000; transition: opacity .8s; pointer-events: none }
+#bar { position: fixed; left: 24px; right: 24px; bottom: 18px; display: flex; gap: 14px; align-items: center } #bar button { min-width: 76px; padding: 7px 14px; color: inherit; background: #1a110ccc; border: 1px solid #eadfcd44; border-radius: 3px; font: inherit; cursor: pointer } #bar button:focus-visible, #bar input:focus-visible { outline: 2px solid #e9b36a }
+#names { position: fixed; left: 20px; right: 20px; bottom: 62px; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none } #names button { flex: none; padding: 6px 12px; color: inherit; background: none; border: 0; border-bottom: 1px solid transparent; font: inherit; opacity: .78; cursor: pointer; text-shadow: 0 1px 8px #000 } #names button[aria-current=true] { opacity: 1; border-color: #e9b36a } #names button:hover { opacity: 1 } #names button:focus-visible { outline: 2px solid #e9b36a; outline-offset: -2px }
+#bar input { flex: 1; accent-color: #d99a4e; height: 24px } #hint { opacity: .75; white-space: nowrap; text-shadow: 0 1px 8px #000 } #bad { position: fixed; inset: 0; display: none; place-items: center; padding: 40px; text-align: center } @media (max-width: 700px) { #hint { display: none } }</style>
+<canvas aria-label="Lanterns and a screen of wooden lattice in a tea room, and the patterns their light throws"></canvas><div id="words"></div><nav id="names" aria-label="Pieces"></nav><div id="bar"><button id="play">Pause</button><input id="time" type="range" min="0" step="0.01" aria-label="Time"><span id="hint">Drag to walk round · drag the lantern to turn it</span></div><div id="bad"></div>
+<noscript><p style="position:fixed;inset:0;display:grid;place-items:center">Drawn live in the browser: it needs JavaScript and WebGPU.</p></noscript>
+<script type="module" src="./src/page.js"></script></html>
+
