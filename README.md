@@ -6,6 +6,8 @@ Kumiko is the Japanese craft of fitting thin strips of wood into a lattice, with
 a standing screen, and their light goes round a small tea room. Made with [Daedala](https://github.com/metavert-io/daedala) and traced live
 in the browser with WebGPU.
 
+https://github.com/user-attachments/assets/faca6e33-38b7-4393-a3b0-040279a247fe
+
 **See it live** at [demos.metavert.io/kumiko](https://demos.metavert.io/kumiko/index.html), in a browser with WebGPU, and more
 about it at [metavert.io/3dweb/kumiko](https://metavert.io/3dweb/kumiko).
 
